@@ -63,6 +63,10 @@ Payload MD5：1d1e55169bb01d9bb61d9a94727df6fe
 SHA-256：93f57708610fd4eeac2ced81d4889b3a2b385b9cedfe201b9a4d3973c215e489
 ```
 
+## 致谢
+
+感谢 [fightnvrgp/Godox-iT32-SingleContact](https://github.com/fightnvrgp/Godox-iT32-SingleContact) 项目提供的固件分析、X5 地址配置和补丁工具链参考。
+
 ## 风险说明
 
 这是针对 Godox iT32 V1.18 的第三方固件修改，与 Godox 官方无关。刷写第三方固件存在变砖、功能异常或设备损坏风险，请自行承担责任。
